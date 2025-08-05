@@ -57,7 +57,7 @@ This project is part of a 2-month Python Developer internship at **Technocolabs 
 
 1. **Clone the repo:**
 ```bash
-git clone https://github.com/<your-username>/product-listing-app.git
+git clone https://github.com/Technocolabs100/Python-Developer-Internship.git
 cd product-listing-app
 ```
 
@@ -118,4 +118,3 @@ This project is for educational use only and is part of the **Technocolabs Softw
 
 **Yasin Shah**  
 Mentor | Technocolabs Softwares  
-[LinkedIn](https://www.linkedin.com/) • [GitHub](https://github.com/)
